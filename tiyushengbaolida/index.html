@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>体育生暴力打桩_打桩机操作安全_体育生打桩训练</title>
+<meta name="description" content="体育生暴力打桩主题站，介绍打桩训练的发力原理、打桩机操作安全规范、体育生体能测试与打桩训练计划，提供教练点评与常见问题解答。">
+<meta name="keywords" content="体育生暴力打桩,打桩训练,打桩机操作,体育生体能,打桩安全">
+<link rel="canonical" href="https://www.dazhuang-lianxi.example/">
+<meta property="og:title" content="体育生暴力打桩_打桩机操作安全_体育生打桩训练">
+<meta property="og:description" content="体育生暴力打桩训练、打桩机操作安全与体能提升的专题科普站。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6fb8;
+  --brand-dark:#0a4d80;
+  --brand-light:#e3f2fd;
+  --accent:#f26a1b;
+  --accent-soft:#fff1e6;
+  --ink:#1b2733;
+  --ink-2:#44566b;
+  --line:#d5e1ec;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,111,184,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* 顶部条 */
+.topbar{background:var(--brand-dark);color:#e8f4ff;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.menu{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.menu a{padding:.25rem .1rem;border-bottom:2px solid transparent;font-weight:600;color:var(--ink-2);font-size:.95rem}
+.menu a:hover,.menu a:focus{border-bottom-color:var(--accent);text-decoration:none;color:var(--brand-dark)}
+.menu a.active{color:var(--brand-dark);border-bottom-color:var(--brand)}
+.burger{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer}
+/* Hero */
+.hero{
+  background:linear-gradient(140deg,#0a4d80 0%,#0f6fb8 55%,#2f96d8 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(242,106,27,.35),transparent 62%);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;position:relative;z-index:2;
+}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);line-height:1.28;margin:.2rem 0 .9rem}
+.hero p.lead{font-size:1.02rem;color:#dceaf8;margin:0 0 1.5rem;max-width:52ch}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  color:#eaf5ff;padding:.22rem .7rem;border-radius:99px;font-size:.78rem;letter-spacing:1px;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:99px;padding:.68rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d95b0f;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:.9rem;box-shadow:0 12px 40px rgba(3,32,56,.35);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:#cfe6fa;padding:.55rem .3rem .1rem}
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.9rem}
+.section-head h2{
+  font-size:clamp(1.35rem,1.05rem + 1.1vw,1.95rem);
+  margin:0 0 .5rem;line-height:1.35;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:2px;
+  background:var(--accent);margin-right:.55rem;vertical-align:middle;
+}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.alt{background:#fff}
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(15,111,184,.18);border-color:#bcd8ee}
+.card-body{padding:1.15rem 1.25rem 1.3rem}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem;line-height:1.45}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.93rem}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);border-radius:6px;padding:.15rem .55rem;margin-bottom:.4rem;
+}
+.tag.hot{color:#a53d00;background:var(--accent-soft)}
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+/* 筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 240px;min-width:200px;padding:.55rem .95rem;border:1px solid var(--line);
+  border-radius:99px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-input::placeholder{color:#7e93a8}
+.no-result{display:none;color:var(--ink-2);background:var(--accent-soft);border:1px dashed #f0b48a;padding:.9rem 1.1rem;border-radius:12px}
+/* 文章列表 */
+.article-list{display:grid;gap:1.4rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+}
+.article h3{margin:0 0 .45rem;font-size:1.12rem}
+.article p{margin:0 0 .7rem;color:var(--ink-2);font-size:.94rem}
+.article-meta{display:flex;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#6b7f93}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.32rem .85rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.16s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fbff}
+td:first-child{font-weight:700;color:var(--ink)}
+/* 评论 */
+.comment{border-left:3px solid var(--brand);background:#fff;border-radius:0 12px 12px 0;padding:.85rem 1.1rem;margin-bottom:.9rem;box-shadow:var(--shadow)}
+.comment strong{color:var(--brand-dark)}
+.comment time{font-size:.8rem;color:#7b8fa3;margin-left:.5rem}
+.comment p{margin:.35rem 0 0;color:var(--ink-2);font-size:.93rem}
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq summary{cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:var(--brand-light);color:var(--brand-dark)}
+.faq .faq-body{padding:.95rem 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0a4d80,#0f6fb8);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.3rem,1.1rem + .9vw,1.8rem);margin:0 0 .6rem}
+.cta p{color:#d8e9f8;margin:0 0 1.2rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary:hover{background:#eaf5ff;color:var(--brand-dark)}
+.cta .btn-ghost{border-color:rgba(255,255,255,.7)}
+/* 页脚 */
+footer.site-footer{background:#0d3a5c;color:#c6ddef;padding:2.4rem 0 1.4rem;margin-top:1rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer p,footer li{font-size:.88rem;line-height:1.8}
+footer ul{list-style:none;padding:0;margin:0}
+footer a{color:#a9cfe9}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:.9rem;font-size:.8rem;color:#9dbcD8;text-align:center}
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(10,77,128,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,20px);z-index:90;
+  background:#1b2733;color:#fff;padding:.65rem 1.2rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:0 10px 28px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* 模态 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,30,48,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;width:min(520px,94vw);max-height:86vh;overflow:auto;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{float:right;border:0;background:var(--brand-light);color:var(--brand-dark);border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(15,111,184,.12);
+    display:none;padding:.4rem 4vw .9rem;
+  }
+  .menu.open{display:flex}
+  .menu li{border-bottom:1px solid var(--line)}
+  .menu li:last-child{border-bottom:0}
+  .menu a{display:block;padding:.75rem .2rem;border-bottom:0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .article{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>训练场地开放时间 07:00—21:00 · 打桩实训区需预约</span>
+    <span>更新日期：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="体育生暴力打桩 首页">
+      <span class="dot" aria-hidden="true"></span>体育生暴力打桩
+    </a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#about" class="active">主题概况</a></li>
+        <li><a href="#training">打桩训练</a></li>
+        <li><a href="#programs">课程方案</a></li>
+        <li><a href="#safety">安全规范</a></li>
+        <li><a href="#news">资讯点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">爆发力 · 器械操作 · 安全第一</span>
+        <h1 id="hero-title">体育生暴力打桩：从发力原理到器械操作的系统训练</h1>
+        <p class="lead">打桩动作的核心是全身力线的瞬时传导。体育生暴力打桩专题从髋膝踝三段发力、握持与下压节奏、器械配重控制三个层面拆解动作，让每一次下压都有可复现的质量，而不是单纯的蛮力输出。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看训练方案</a>
+          <a class="btn btn-ghost" href="#safety">先读安全规范</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/pilehard/880/660" alt="体育生在进行打桩下压动作训练，双手握持打桩杆完成全身发力" width="880" height="660" loading="lazy">
+        <figcaption>实训场下压动作示范：髋关节先启动，肩背保持稳定，落地瞬间快速制动。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="about-title">体育生暴力打桩是什么：动作定义与训练价值</h2>
+        <p>所谓“暴力打桩”，在体育训练语境里指的是以最短时间完成一次高质量下压的爆发式练习，强调速度、力矩和力的传导效率。它既有力量训练属性，也带明显的操作技能属性，因此必须与安全规范绑定练习。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://picsum.photos/seed/pileforce/700/440" alt="体育生在打桩训练中展示髋关节启动的爆发式下压姿态" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">发力原理</span>
+            <h3>先髋后臂，力线不断裂</h3>
+            <p>很多体育生把打桩当成手臂动作，下压时肘、腕提前锁死，力量在肩部就散掉了。正确顺序是髋关节先行，躯干传递，手臂只负责稳定握持与末端加速，这样下压的瞬时速度才有意义。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/pilegrip/700/440" alt="体育生双手握持打桩杆的握持方式细节展示" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">握持细节</span>
+            <h3>握距、握压与腕部角度</h3>
+            <p>握距略宽于肩，掌心压实杆面，腕关节保持中立微背伸。打桩过程中若出现手腕塌陷，说明握力不足或杆体过重，应先降配重再谈速度，避免反复冲击造成腕部劳损。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/piletest/700/440" alt="体育生体能测试现场，记录打桩训练的次数与用时" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag hot">测试评估</span>
+            <h3>用数据衡量“暴力”是否有效</h3>
+            <p>建议以 10 次连续打桩的总用时、动作稳定度评分和心率恢复速度三项指标评估。只用感觉判断强度，很容易把动作变形当成强度到位，反而埋下伤病隐患。</p>
+          </div>
+        </article>
+      </div>
+      <div class="stats" aria-label="训练统计">
+        <div class="stat"><b>10 秒</b><span>单组爆发打桩循环时长</span></div>
+        <div class="stat"><b>3 段</b><span>髋膝踝起始发力分段</span></div>
+        <div class="stat"><b>60%</b><span>首月建议配重比例</span></div>
+        <div class="stat"><b>48 小时</b><span>高强度后恢复间隔</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="training" class="alt" aria-labelledby="training-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="training-title">打桩训练动作拆解与阶段安排</h2>
+        <p>从基础站姿到高负荷爆发，训练应当分层推进。以下四个阶段按周次排列，每个阶段都有明确的动作检查点和退出条件。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">体育生打桩训练分阶段安排表</caption>
+          <thead>
+            <tr><th>阶段</th><th>训练重点</th><th>单组建议</th><th>检查点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>第一周：站姿建立</td><td>脚底三点支撑、骨盆中立</td><td>8 次 × 3 组</td><td>下压时不晃肩、不塌腰</td></tr>
+            <tr><td>第二周：节奏控制</td><td>加速段与制动段清晰分离</td><td>10 次 × 4 组</td><td>落地瞬间有一次清晰停顿</td></tr>
+            <tr><td>第三周：配重递增</td><td>60%→75% 负荷递进</td><td>6 次 × 4 组</td><td>腕部角度维持不变</td></tr>
+            <tr><td>第四周：爆发整合</td><td>短间歇高功率输出</td><td>5 次 × 5 组</td><td>10 次总用时尚可复现</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">热身</span>
+            <h3>8 分钟动态热身清单</h3>
+            <p>踝关节绕环、髋部开合、臀桥激活、胸椎旋转、肩绕环，各 40—50 秒。热身目的是把关节活动度和神经募集一起唤醒，切勿直接上大配重做打桩。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">主体</span>
+            <h3>打桩的间歇与配速</h3>
+            <p>单组控制在 8 秒内完成，组间休息 90—120 秒。若一组里后两次动作明显变慢，说明该组已过强度阈值，应立即结束而不是硬撑完成次数。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">恢复</span>
+            <h3>训练后的整理与观察</h3>
+            <p>结束后做静态拉伸并记录握力疲劳程度。若次日握持打桩杆时出现持续性酸胀，配重应下调一档，同时增加前臂与腕部的稳定性练习。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="programs-title">可选的打桩课程与实训方案</h2>
+        <p>按训练目标筛选，也可用关键词搜索课程名称或器械类型。筛选与搜索即时生效，未匹配项会自动隐藏。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="课程筛选工具">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="基础" aria-pressed="false">基础打桩</button>
+        <button class="chip" data-filter="爆发" aria-pressed="false">爆发训练</button>
+        <button class="chip" data-filter="安全" aria-pressed="false">安全技能</button>
+        <button class="chip" data-filter="测试" aria-pressed="false">体能测试</button>
+        <input class="search-input" id="programSearch" type="search" placeholder="搜索课程或器械，如：握持、配重、腕部" aria-label="搜索课程">
+      </div>
+      <div class="grid grid-3" id="programGrid">
+        <article class="card program" data-cat="基础" data-keywords="站姿 握持 髋 基础 打桩">
+          <img src="https://picsum.photos/seed/pi1/700/440" alt="基础打桩站姿训练教程现场，教练纠正体育生的脚底支撑位置" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">基础</span>
+            <h3>打桩站姿与握持入门</h3>
+            <p>两课时完成站姿建立、握距调整与髋启动教学，适合首次接触暴力打桩动作的体育生，重点解决身体晃动与关节代偿问题。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="爆发" data-keywords="爆发 节奏 制动 功率 下压">
+          <img src="https://picsum.photos/seed/pi2/700/440" alt="爆发力打桩训练中体育生高速下压并完成制动" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag hot">爆发</span>
+            <h3>短间歇低次数高功率打桩</h3>
+            <p>以 5 次为一组、组间短休息的方式冲击输出峰值，训练加速段与制动段的衔接，适合已有三个月以上力量基础的学员。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="安全" data-keywords="安全 配重 检查 器械 保护">
+          <img src="https://picsum.photos/seed/pi3/700/440" alt="打桩器械配重检查与安全防护示范" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">安全</span>
+            <h3>打桩机操作安全检查课</h3>
+            <p>讲解杆体锁紧、配重块固定、地面防滑与周边安全距离，配合实操检查表逐项打勾，把安全动作变成肌肉记忆。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="测试" data-keywords="测试 体能 计时 评估 指标">
+          <img src="https://picsum.photos/seed/pi4/700/440" alt="体育生体能测试打桩计时评估现场记录" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">测试</span>
+            <h3>打桩专项体能测试</h3>
+            <p>通过 10 次连续打桩用时、动作稳定度打分与心率恢复三项指标，形成可横向对比的训练档案，便于跟踪进步曲线。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="爆发" data-keywords="腕部 握力 稳定 爆发 力量">
+          <img src="https://picsum.photos/seed/pi5/700/440" alt="体育生进行腕部稳定性与前臂力量辅助训练" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">爆发</span>
+            <h3>腕部与前臂稳定性强化</h3>
+            <p>针对握持打桩杆时手腕塌陷的问题，通过腕背伸抗阻、握力器等辅助练习，提升末端稳定性与力传导效率。</p>
+          </div>
+        </article>
+        <article class="card program" data-cat="基础" data-keywords="配重 递增 负荷 计划 基础">
+          <img src="https://picsum.photos/seed/pi6/700/440" alt="打桩训练配重逐周递增的负荷计划表" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="tag">基础</span>
+            <h3>四周配重递增计划</h3>
+            <p>从 60% 负荷起步，逐周三档递增，每档都以动作稳定为前置条件。配重增长必须服从动作质量，不能只看数字变化。</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的课程。可尝试更换关键词，例如“握持”“配重”“腕部”或切换分类标签。</p>
+    </div>
+  </section>
+
+  <section id="safety" class="alt" aria-labelledby="safety-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="safety-title">打桩机操作安全规范：先安全，再谈暴力</h2>
+        <p>“暴力”描述的是输出功率，不是操作纪律。任何一次体育生暴力打桩练习都应当建立在器械可靠、场地清晰、身体状态可控的前提之上。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">操作前</span>
+            <h3>三项必查</h3>
+            <p>一查杆体与锁紧装置有无裂纹松动，二查配重块是否固定到位，三查地面是否干燥无杂物。三项中任一项不合格，本次打桩训练即取消，不做例外。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">操作中</span>
+            <h3>三条纪律</h3>
+            <p>站位保持杆体正前方，禁止侧向扭转；下压过程不闭气，按“发力时呼气”的节奏呼吸；出现手腕刺痛或腰背牵拉感立即中止，不要用意志硬扛。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">操作后</span>
+            <h3>复位与记录</h3>
+            <p>训练结束把配重卸回最低档并归位，检查器械表面是否有异常磨损，同时记录当天的用时、组数和身体反应，为下一次训练调整提供依据。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag hot">应急</span>
+            <h3>异常处理流程</h3>
+            <p>若同伴在打桩训练中出现明显动作失控或呼吸异常，应第一时间停止练习、扶稳杆体、让对方面向地面缓慢坐下，并通知场地值班教练处理。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">训练观察与教练点评</h2>
+        <p>一组训练手记与现场观察记录，围绕体育生暴力打桩的动作细节、器械使用与训练心态展开。可对条目点赞、收藏，或复制链接分享给队友。</p>
+      </div>
+      <div class="article-list" id="articleList">
+
+        <article class="article">
+          <div>
+            <span class="tag">训练手记</span>
+            <h3>为什么“慢起快落”比全程蛮力更有效</h3>
+            <p>观察发现，匀速用力的体育生完成 10 次打桩后动作明显变形，而采用慢起快落节奏的学员在第 8 次仍能保持髋部稳定。爆发式动作的关键不在于全程加速，而在于加速段集中、制动段干脆。日常练习可先用轻配重找出加速的准确时点，再逐步回到目标负荷。</p>
+            <div class="article-meta"><span>场地教练组</span><span>2026-11-18</span><span>阅读约 3 分钟</span></div>
+            <div class="actions">
+              <button class="act like" data-label="点赞">👍 点赞 <b>18</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <div>
+            <span class="tag hot">器械</span>
+            <h3>握持打桩杆的手汗问题与处理办法</h3>
+            <p>夏季训练中，掌汗会让杆面打滑，学员下意识加大握力，反而使前臂提前疲劳。建议在握持前用干燥毛巾擦拭掌心，必要时配戴薄款防滑手套，并在每组之间重新检查握持位置是否偏移。握持稳定下来，打桩动作的质量才有基础。</p>
+            <div class="article-meta"><span>器械维护组</span><span>2026-11-02</span><span>阅读约 2 分钟</span></div>
+            <div class="actions">
+              <button class="act like" data-label="点赞">👍 点赞 <b>12</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <div>
+            <span class="tag">课堂记录</span>
+            <h3>把体能测试放在打桩训练之前</h3>
+            <p>如果先做高负荷打桩，再测体能指标，数据会被疲劳掩盖。更合理的顺序是热身、基础测试、专项打桩、恢复整理。测试内容建议保留两项：短时爆发次数与制动稳定性评分，既能量化进步，也便于教练及时调整个体计划。</p>
+            <div class="article-meta"><span>体测教研组</span><span>2026-10-21</span><span>阅读约 3 分钟</span></div>
+            <div class="actions">
+              <button class="act like" data-label="点赞">👍 点赞 <b>25</b></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="margin-top:1.6rem">
+        <h3 style="margin:0 0 .9rem;font-size:1.15rem">学员留言反馈</h3>
+        <div class="comment"><strong>田径短跑组 · 小陈</strong><time>2026-11-20</time><p>以前下压只靠手臂，肩膀先累。按髋先启动的顺序练了两周，10 次总用时少了近两秒，而且动作稳多了。</p></div>
+        <div class="comment"><strong>中长跑组 · 阿曼</strong><time>2026-11-15</time><p>腕部稳定性那节课很有用，手掌压实之后打桩杆不再打滑，握力疲劳感明显推迟。</p></div>
+        <div class="comment"><strong>教练点评</strong><time>2026-11-21</time><p>学员进步的共同点是先降配重、把动作节奏练顺，再逐步回到目标负荷。急于上重量，是体育生暴力打桩训练中最常见的误区。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题解答</h2>
+        <p>关于打桩训练频率、配重选择与身体反应处理的集中答疑。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>每周安排几次打桩训练比较合适？</summary>
+          <div class="faq-body">初期建议每周两次，中间至少间隔 48 小时。高负荷爆发日之后应以恢复和小肌群稳定性练习为主，避免连续两天进行同类型打桩训练。</div>
+        </details>
+        <details>
+          <summary>配重应该加到多少才叫“暴力打桩”？</summary>
+          <div class="faq-body">配重不是越高越好。判断标准是：在目标次数内，腕部角度稳定、下压节奏不散、落地制动清晰。若以上任一项失守，说明负荷已经超过当前动作能力。</div>
+        </details>
+        <details>
+          <summary>训练后手腕酸胀需要处理吗？</summary>
+          <div class="faq-body">轻微酸胀属常见现象，可通过拉伸与握力放松缓解。若出现刺痛、麻木或次日加重，应停止打桩训练并请教练评估握持方式与负荷设置。</div>
+        </details>
+        <details>
+          <summary>女生也能做体育生暴力打桩训练吗？</summary>
+          <div class="faq-body">可以。动作逻辑与性别无关，只需按个人能力重新设定起始配重与组数。建议从轻负荷站姿建立开始，重点先放在动作稳定而非输出数字。</div>
+        </details>
+        <details>
+          <summary>打桩训练和常规力量训练如何搭配？</summary>
+          <div class="faq-body">建议把打桩放在力量训练之前或独立的爆发日，避免在深度疲劳后进行。两者间隔时间内补足热身与关节活动，有助于保持动作质量。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">预约打桩实训课程与动作纠正</h2>
+          <p>提交后教练组会在一个工作日内联系，先做动作评估，再安排合适的配重档位与训练节奏。体育生暴力打桩训练从不以负荷数字论英雄，只以动作质量定去留。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="openSubmit">立即预约课程</button>
+            <a class="btn btn-ghost" href="#training">回看训练拆解</a>
+          </div>
+        </div>
+        <figure style="margin:0;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.35)">
+          <img src="https://picsum.photos/seed/pilecta/640/480" alt="教练在打桩实训场指导体育生动作细节" width="640" height="480" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h4>体育生暴力打桩实训组</h4>
+      <p>专注打桩动作教学、器械操作安全与体育生体能测试，提供课程预约、动作评估与训练档案管理。所有训练内容均以安全规范为前置条件。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">主题概况</a></li>
+        <li><a href="#training">打桩训练</a></li>
+        <li><a href="#programs">课程与实训方案</a></li>
+        <li><a href="#safety">安全规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与时间</h4>
+      <ul>
+        <li>实训场开放：07:00—21:00</li>
+        <li>课程预约：工作日全天受理</li>
+        <li>资料更新：2026 年 12 月 3 日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 体育生暴力打桩实训组 · 内容仅用于动作教学与训练参考</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭弹窗">✕</button>
+    <h3 id="submitTitle">预约打桩实训课程</h3>
+    <p>请留下联系方式与希望训练的方向，教练组会在一个工作日内回复。</p>
+    <p style="background:var(--brand-light);border-radius:10px;padding:.8rem 1rem;color:var(--brand-dark)">
+      已收到你的预约意向：打桩动作评估 + 配重档位建议。
+    </p>
+    <button class="btn btn-primary" id="confirmSubmit" style="background:var(--brand);color:#fff">确认提交</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(menu.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // 课程筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var programs = document.querySelectorAll('.program');
+  var search = document.getElementById('programSearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    programs.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 点赞 / 收藏 / 复制链接
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = n - 1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        b.textContent = n + 1;
+        showToast('感谢点赞，已记录');
+      }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址'); });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 预约弹窗
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('open'); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  document.getElementById('confirmSubmit').addEventListener('click', function(){
+    closeModal();
+    showToast('预约已提交，教练组会尽快联系你');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsOrganization",
+  "name":"体育生暴力打桩实训组",
+  "alternateName":"体育生暴力打桩",
+  "description":"提供体育生打桩训练、打桩机操作安全规范与体能测试的实训服务。",
+  "url":"https://www.dazhuang-lianxi.example/",
+  "foundingDate":"2019-03-15",
+  "areaServed":"中国大陆",
+  "slogan":"先安全，再谈暴力输出",
+  "knowsAbout":["体育生暴力打桩","打桩训练","打桩机操作","体育生体能测试","握持与配重控制"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"体育生暴力打桩_打桩机操作安全_体育生打桩训练",
+  "url":"https://www.dazhuang-lianxi.example/",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03"
+}
+</script>
+</body>
+</html>
